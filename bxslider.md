@@ -15,11 +15,11 @@
 `$(document).ready(function(){`
   `$('.bxslider').bxSlider();`
 `});`
-ตัวอย่างการใช้งานเบื้องต้น
-ทำการ download code มาจากนั้นทำการแตกไฟล์ จะได้ดังรูป
-![](https://upic.me/i/tq/e9600.jpg)
-จากนั้นทำการสร้างไฟล์ HTML ขึ้นมาโดยในที่นี้ใช้ชื่อ index.html 
-จากนั้นทำ Sample Code ไปใส่
+### ตัวอย่างการใช้งานเบื้องต้น
+ทำการ download code มาจากนั้นทำการแตกไฟล์ จะได้ดังรูป<br>
+![](https://upic.me/i/tq/e9600.jpg)<br>
+จากนั้นทำการสร้างไฟล์ HTML ขึ้นมาโดยในที่นี้ใช้ชื่อ index.html<br> 
+จากนั้นทำ Sample Code ไปใส่<br>
 ### หน้าจอแสดงผลลัพธ์
 ![](https://upic.me/i/31/dus01.jpg)
 ![](https://upic.me/i/j9/a0s02.jpg)
