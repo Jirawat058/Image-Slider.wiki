@@ -16,7 +16,8 @@
   `$('.bxslider').bxSlider();`
 `});`
 # ตัวอย่างการใช้งานเบื้องต้น
-ทำการ download code มาจากนั้นทำการแตกไฟล์ จะได้ดังรูป<br>
+ทำการ download code จาก http://bxslider.com/lib/jquery.bxslider.zip<br>
+จากนั้นทำการแตกไฟล์ จะได้ดังรูป<br>
 ![](https://upic.me/i/tq/e9600.jpg)<br>
 จากนั้นทำการสร้างไฟล์ HTML ขึ้นมาโดยในที่นี้ใช้ชื่อ index.html<br> 
 จากนั้นทำ Sample Code ไปใส่<br>
