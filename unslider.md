@@ -67,76 +67,76 @@
     ``<!-- CSS -->``
     ``<style type="text/css">``
 
-``* { ``
-  ``margin: 0;``
-  ``padding: 0;``
-  ``-webkit-box-sizing: border-box; ``
-``}``
+* { 
+margin: 0;
+  padding: 0;
+  -webkit-box-sizing: border-box; 
+}
 
-``.banner {``
-``position: relative;``
-``width: 100%;``
-``overflow: auto;``
-``top: 50px;``
-``/*z-index: -1;*/``
+.banner {
+position: relative;
+width: 100%;
+overflow: auto;
+top: 50px;
+/*z-index: -1;*/
 
-``font-size: 18px;``
-``line-height: 24px;``
-``text-align: center;``
+font-size: 18px;
+line-height: 24px;
+text-align: center;
 
-``color: #FFFFFF;``
-``text-shadow: 0 0 1px rgba(0,0,0,.05), 0 1px 2px rgba(0,0,0,.3);``
+color: #FFFFFF;
+text-shadow: 0 0 1px rgba(0,0,0,.05), 0 1px 2px rgba(0,0,0,.3);
 
-``background: #FFFFFF;``
-``box-shadow: 0 1px 2px rgba(0,0,0,.25);``
-``}``
-``.banner ul {``
-``list-style: none;``
-``width: 300%;``
-``}``
-``.banner ul li {``
-``display: block;``
-``float: left;``
+background: #FFFFFF;
+box-shadow: 0 1px 2px rgba(0,0,0,.25);
+}
+.banner ul {
+list-style: none;
+width: 300%;
+}
+.banner ul li {
+display: block;
+float: left;
 
-``min-height: 500px;``
+min-height: 500px;
 
-``-o-background-size: 100% 100%;``
-``-ms-background-size: 100% 100%;``
-``-moz-background-size: 100% 100%;``
-``-webkit-background-size: 100% 100%;``
-``background-size: 100% 100%;``
+-o-background-size: 100% 100%;
+-ms-background-size: 100% 100%;
+-moz-background-size: 100% 100%;
+-webkit-background-size: 100% 100%;
+background-size: 100% 100%;
 
-``box-shadow: inset 0 -3px 6px rgba(0,0,0,.1);``
-``}``
+box-shadow: inset 0 -3px 6px rgba(0,0,0,.1);
+}
 
-``.banner .inner {``
-``padding: 360px 0 110px;``
+.banner .inner {
+padding: 360px 0 110px;
 
-``float: left;``
-``vertical-align:-100px;``
-``}``
+float: left;
+vertical-align:-100px;
+}
 
-``.banner h1, .banner h2 {``
+.banner h1, .banner h2 {
 
-``font-size: 40px;``
-``line-height: 52px;``
-``color: #fff;``
-``}``
+font-size: 40px;
+line-height: 52px;
+color: #fff;
+}
 
-``.banner .btn {``
-``display: inline-block;``
-``margin: 25px 0 0;``
-``padding: 9px 22px 7px;``
-``clear: both;``
+.banner .btn {
+display: inline-block;
+margin: 25px 0 0;
+padding: 9px 22px 7px;
+clear: both;
 
-``color: #fff;``
-``font-size: 12px;``
-``font-weight: bold;``
-``text-transform: uppercase;``
-``text-decoration: none;``
-``border : rgba(255, 255, 255, 0.4) solid 2px;``
-``border-radius: 5px;``
-``}``
+color: #fff;
+font-size: 12px;
+font-weight: bold;
+text-transform: uppercase;
+text-decoration: none;
+border : rgba(255, 255, 255, 0.4) solid 2px;
+border-radius: 5px;
+}
 ``.banner .btn:hover {``
 ``background : rgba(255, 255, 255, 0.05);``
 ``}``
