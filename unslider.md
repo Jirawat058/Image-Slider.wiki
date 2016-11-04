@@ -274,3 +274,5 @@ opacity: 1;
 
 * * * * * * หน้าจอการแสดงผลลัพท์
 
+[](https://goo.gl/photos/VJ8qao5oqhpuNiB99)
+
