@@ -1,4 +1,4 @@
-![](https://goo.gl/photos/V7Hxq9yjftcVZ1wW9)# # วิธีการงานงาน
+# # วิธีการงานงาน
 
 1.สร้างไฟล์ HTML
 
