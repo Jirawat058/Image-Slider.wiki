@@ -10,8 +10,11 @@ How to use it:
 
 Sample code
 <div class="my<a href="http://www.jqueryscript.net/slider/">Slider</a>">
+
 <div class="slide-wrapper">
+
 <div class="slide" style="background:#111;"></div>
+
 <div class="slide" style="background:#999;"></div>
 <div class="slide" style="background:#ddd;"></div>
 </div>
