@@ -29,22 +29,39 @@
 ###    you would like your slider to appear in the page):
 
 ` <div class="ism-slider" id="my-slider">`
+
    `<ol>`
+
      `<li>`
+
        `<img src="ism/image/slides/flower-729514_1280.jpg">`
+
        `<div class="ism-caption ism-caption-0">My slide caption text</div>`
+
      `</li>`
+
      `<li>`
+
        `<img src="ism/image/slides/beautiful-701678_1280.jpg">`
+
        `<div class="ism-caption ism-caption-0">My slide caption text</div>`
+
      `</li>`
+
      `<li>`
+
        `<img src="ism/image/slides/summer-192179_1280.jpg">`
+
        `<div class="ism-caption ism-caption-0">My slide caption text</div>`
+
      `</li>`
+
    `</ol>`
+
  `</div>`
+
  `<p class="ism-badge" id="my-slider-ism-badge"><a class="ism-link" href="http://imageslidermaker.com" rel="nofollow">generated with ISM</a></p>`
+
 ### You can add more image by adding more
 `     <li>`
 
@@ -90,6 +107,7 @@
 `<div class='container'>`
 
 `<div class="ism-slider" id="my-slider">`
+
   `<ol>`
 
     `<li>`
