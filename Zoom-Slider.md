@@ -1,7 +1,6 @@
 # วิธีการติดตั้ง
 1. ดาวน์โหลด responsive-slider ได้ที่ http://www.menucool.com/responsive-slider <br>
 2. Click the download button to get the demo's source code: HTML, CSS and JavaScript files. Then copy them into your own project.<br>
-![](http://cdn.jssor.com/demos/img/landscape/03.jpg)
 # ตัวอย่างการใช้งานเบื้องต้น
 HTML<br>
 `<!DOCTYPE html>`<br>
