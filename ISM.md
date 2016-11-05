@@ -18,7 +18,7 @@
 
 ` <link rel="stylesheet" href="ism/css/my-slider.css"/>`
 
- `<script src="ism/js/ism-2.2.min.js"></script>`
+` <script src="ism/js/ism-2.2.min.js"></script>`
 
 ### 2. Copy the ism/ directory into the root directory of the project.
 ###    The css, js and image paths are relative, meaning the ism/
@@ -31,35 +31,36 @@
 ` <div class="ism-slider" id="my-slider">`
 
 `   <ol>`
+
 `     <li>`
 
-       `<img src="ism/image/slides/flower-729514_1280.jpg">`
+`       <img src="ism/image/slides/flower-729514_1280.jpg">`
 
-       `<div class="ism-caption ism-caption-0">My slide caption text</div>`
+`       <div class="ism-caption ism-caption-0">My slide caption text</div>`
 
-     `</li>`
+`     </li>`
 
-     `<li>`
+`     <li>`
 
-       `<img src="ism/image/slides/beautiful-701678_1280.jpg">`
+`       <img src="ism/image/slides/beautiful-701678_1280.jpg">`
 
-       `<div class="ism-caption ism-caption-0">My slide caption text</div>`
+`       <div class="ism-caption ism-caption-0">My slide caption text</div>`
 
-     `</li>`
+`     </li>`
 
-     `<li>`
+`     <li>`
 
-       `<img src="ism/image/slides/summer-192179_1280.jpg">`
+`       <img src="ism/image/slides/summer-192179_1280.jpg">`
 
-       `<div class="ism-caption ism-caption-0">My slide caption text</div>`
+`       <div class="ism-caption ism-caption-0">My slide caption text</div>`
 
-     `</li>`
+`     </li>`
 
-   `</ol>`
+`   </ol>`
 
- `</div>`
+` </div>`
 
- `<p class="ism-badge" id="my-slider-ism-badge"><a class="ism-link" href="http://imageslidermaker.com" rel="nofollow">generated with ISM</a></p>`
+` <p class="ism-badge" id="my-slider-ism-badge"><a class="ism-link" href="http://imageslidermaker.com" rel="nofollow">generated with ISM</a></p>`
 
 ### You can add more image by adding more
 `     <li>`
@@ -107,33 +108,33 @@
 
 `<div class="ism-slider" id="my-slider">`
 
-  `<ol>`
+`  <ol>`
 
-    `<li>`
+`    <li>`
 
-      `<img src="ism/image/slides/flower-729514_1280.jpg">`
+`      <img src="ism/image/slides/flower-729514_1280.jpg">`
 
-      `<div class="ism-caption ism-caption-0">My slide caption text 1</div>`
+`      <div class="ism-caption ism-caption-0">My slide caption text 1</div>`
 
-    `</li>`
+`    </li>`
 
-    `<li>`
+`    <li>`
 
-      `<img src="ism/image/slides/beautiful-701678_1280.jpg">`
+`      <img src="ism/image/slides/beautiful-701678_1280.jpg">`
 
-      `<div class="ism-caption ism-caption-0">My slide caption text 2</div>`
+`      <div class="ism-caption ism-caption-0">My slide caption text 2</div>`
 
-    `</li>`
+`    </li>`
 
-    `<li>`
+`    <li>`
 
-      `<img src="ism/image/slides/summer-192179_1280.jpg">`
+`      <img src="ism/image/slides/summer-192179_1280.jpg">`
 
-      `<div class="ism-caption ism-caption-0">My slide caption text 3</div>`
+`      <div class="ism-caption ism-caption-0">My slide caption text 3</div>`
 
-    `</li>`
+`    </li>`
 
-  `</ol>`
+`  </ol>`
 
 `</div>`
 
