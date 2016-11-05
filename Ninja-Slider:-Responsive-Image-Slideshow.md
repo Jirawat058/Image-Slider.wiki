@@ -47,7 +47,7 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
 # หน้าจอการแสดงผลลัพท์
 ![](http://www.menucool.com/slider/ninja-slider/img/a.jpg)
 ![](http://www.menucool.com/slider/ninja-slider/img/b.jpg)
-
+![](http://www.menucool.com/slider/ninja-slider/img/d.jpg)
 # Sample Code
 `var nsOptions =`<br>
 `{`<br>
