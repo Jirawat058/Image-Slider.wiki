@@ -76,3 +76,4 @@ Set by the transitionType option in the ninja-slider.js:
 `};`<br>
 
 `var nslider = new NinjaSlider(nsOptions);`<br>
+#dsf
