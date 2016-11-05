@@ -52,7 +52,7 @@ Zoom effect<br>
 100% full-width<br>
 `#ninja-slider div.slider-inner { max-width:800px; }`<br>
 # หน้าจอการแสดงผลลัพท์
-![](http://www.menucool.com/slider/ninja-slider/img/1.jpg)
+![](https://lh4.googleusercontent.com/kXSEymIV3LFWIdgywY0OPaqT41mLKXdnTo2OswBYaIC5s2eXmZucWj5oekOwJKtJ2e4fnbZWGU9S5Ns=w1366-h662)
 ![](http://www.menucool.com/slider/ninja-slider/img/2.jpg)
 ![](http://www.menucool.com/slider/ninja-slider/img/4.jpg)
 # Sample Code
