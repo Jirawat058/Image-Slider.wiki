@@ -50,7 +50,7 @@
 
 # Sample Output
 
-![Image 1](https://drive.google.com/file/d/0ByHvA56kuU5XbGJkNk5kR29rbkU/view?usp=sharing)
+![Image 1](https://lh4.googleusercontent.com/eAh7klxizN3LvBQWjSFeCP_JJyweucroy0iffAmeuTP-j3Wc8ZN15QS2HStpp1TJvdFqI_ZYIngblqw=w1366-h623-rw)
 ![Image 2](https://drive.google.com/file/d/0ByHvA56kuU5XNDFKcVpyT1l0RzQ/view?usp=sharing)
 ![Image 3](https://drive.google.com/file/d/0ByHvA56kuU5XeFpCdnh0WTFTYVE/view?usp=sharing)
 
