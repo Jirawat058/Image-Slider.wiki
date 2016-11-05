@@ -53,8 +53,8 @@ Zoom effect<br>
 `#ninja-slider div.slider-inner { max-width:800px; }`<br>
 # หน้าจอการแสดงผลลัพท์
 ![](https://lh4.googleusercontent.com/kXSEymIV3LFWIdgywY0OPaqT41mLKXdnTo2OswBYaIC5s2eXmZucWj5oekOwJKtJ2e4fnbZWGU9S5Ns=w1366-h662)
-![](http://www.menucool.com/slider/ninja-slider/img/2.jpg)
-![](http://www.menucool.com/slider/ninja-slider/img/4.jpg)
+![](https://lh3.googleusercontent.com/m3KoZITy9V0miC2KdRQBP2ZUNhuDeCCWsHiKQ5oCvMT2tfH3JSntzzhx7uuqOpNJHT5cUY9j6dvrlRQ=w1366-h662)
+![](https://lh6.googleusercontent.com/lVXoLiBAaEKmwYdS4Qv_bEfJC9sWRa-Ajs08hWBgXKff1kJu78tE7UFhUNDPpXDMDA7S1HRoM3R7JmM=w1366-h662)
 # Sample Code
 Zoom effect
 Set by the transitionType option in the ninja-slider.js:
