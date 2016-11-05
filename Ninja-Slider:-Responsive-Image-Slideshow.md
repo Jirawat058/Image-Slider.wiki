@@ -49,4 +49,22 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
 ![](http://www.menucool.com/slider/ninja-slider/img/b.jpg)
 
 # Sample Code
+`var nsOptions =`<br>
+`{`<br>
+    `sliderId: "ninja-slider",`<br>
+    `transitionType: "slide", //"fade", "slide", "zoom", "kenburns 1.2" or "none"`<br>
+    `autoAdvance: true,`<br>
+    `delay: "default",`<br>
+    `transitionSpeed: "default",`<br>
+    `aspectRatio: "9:6",`<br>
+    `initSliderByCallingInitFunc: false,`<br>
+    `shuffle: false,`<br>
+    `startSlideIndex: 0, //0-based`<br>
+    `navigateByTap: true,`<br>
+    `pauseOnHover: false,`<br>
+    `keyboardNav: true,`<br>
+    `before: null,`<br>
+    `license: "mylicense"`<br>
+`};`<br>
 
+`var nslider = new NinjaSlider(nsOptions);`<br>
