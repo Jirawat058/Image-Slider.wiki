@@ -23,7 +23,7 @@ var nsOptions = {<br>
     license: "(your license key)"<br>
 };<br>
 # หน้าจอการแสดงผลลัพท์
-https://www.google.co.th/search?espv=2&biw=1366&bih=662&tbm=isch&sa=1&q=responsive-slider&oq=responsive-slider&gs_l=img.12...9859637.9859637.0.9862640.0.0.0.0.0.0.0.0..0.0....0...1c.1.64.img..0.0.0.va1VKJaylpg#imgrc=V0xvsPaWhTFKWM%3A<br>
 
+![](http://www.menucool.com/responsive-slider#)
 # Sample Code
 
