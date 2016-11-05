@@ -27,6 +27,5 @@ var nsOptions = {<br>
 
 ![](http://www.menucool.com/slider/ninja-slider/img/b.jpg)<br>
 
-![](http://www.menucool.com/)<br>
 # Sample Code
 
