@@ -44,10 +44,15 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
     `(...rarely used options)`<br>
     `license: "(your license key)"`<br>
 `};`<br>
+Zoom effect
+`var nsOptions = { transitionType: "zoom" }`<br>
+
+100% full-width
+`#ninja-slider div.slider-inner { max-width:800px; }`<br>
 # หน้าจอการแสดงผลลัพท์
-![](http://www.menucool.com/slider/ninja-slider/img/a.jpg)
-![](http://www.menucool.com/slider/ninja-slider/img/b.jpg)
-![](http://www.menucool.com/slider/ninja-slider/img/d.jpg)
+![](http://www.menucool.com/slider/ninja-slider/img/1.jpg)
+![](http://www.menucool.com/slider/ninja-slider/img/2.jpg)
+![](http://www.menucool.com/slider/ninja-slider/img/4.jpg)
 # Sample Code
 Zoom effect
 Set by the transitionType option in the ninja-slider.js:
