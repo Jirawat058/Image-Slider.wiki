@@ -28,24 +28,23 @@
 </html>
 
 2.JavaScript<br>
-Open the ninja-slider.js with Notepad, and customize the options:
-var nsOptions = {
-    sliderId: "ninja-slider",
-    transitionType: "slide", //"fade","slide","zoom","kenburns 1.2","none"
-    autoAdvance: true,
-    delay: "default", //or integer value such as: 3500
-    transitionSpeed: "default", //eg. 500, 1200, or "default"
-    aspectRatio: "9:6",
-    initSliderByCallingInitFunc: false,
-    shuffle: false,
-    startSlideIndex: 0, //0-based
-    navigateByTap: true,
-    keyboardNav: true,
-    before: null,
-    (...rarely used options)
-    license: "(your license key)"
-};
-
+Open the ninja-slider.js with Notepad, and customize the options:<br>
+var nsOptions = {<br>
+    sliderId: "ninja-slider",<br>
+    transitionType: "slide", //"fade","slide","zoom","kenburns 1.2","none"<br>
+    autoAdvance: true,<br>
+    delay: "default", //or integer value such as: 3500<br>
+    transitionSpeed: "default", //eg. 500, 1200, or "default"<br>
+    aspectRatio: "9:6",<br>
+    initSliderByCallingInitFunc: false,<br>
+    shuffle: false,<br>
+    startSlideIndex: 0, //0-based<br>
+    navigateByTap: true,<br>
+    keyboardNav: true,<br>
+    before: null,<br>
+    (...rarely used options)<br>
+    license: "(your license key)"<br>
+};<br>
 # หน้าจอการแสดงผลลัพท์
 
 
