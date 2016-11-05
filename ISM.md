@@ -106,7 +106,6 @@
 `<div class='container'>`
 
 `<div class="ism-slider" id="my-slider">`
-
   `<ol>`
 
     `<li>`
