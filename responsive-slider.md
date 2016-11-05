@@ -45,9 +45,8 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
     `license: "(your license key)"`<br>
 `};`<br>
 # หน้าจอการแสดงผลลัพท์
-![](http://www.menucool.com/slider/ninja-slider/img/a.jpg)<br>
-
-![](http://www.menucool.com/slider/ninja-slider/img/b.jpg)<br>
-
+![](https://www.google.co.th/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjy6KyyspHQAhWGvY8KHYokD5wQjRwIBw&url=https%3A%2F%2Fspeckyboy.com%2Fthe-best-free-responsive-sliders-plugins-for-wordpress%2F&psig=AFQjCNHtGdRsGKOu4MlIcr0lP6fz6XtIog&ust=1478427655848931)
+![](https://www.google.co.th/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjekN_EspHQAhWBRI8KHWVYCuQQjRwIBw&url=http%3A%2F%2Fwww.wpulti.org%2Fresponsive-jquery-image-carousel-slider-plugins%2F&psig=AFQjCNHtGdRsGKOu4MlIcr0lP6fz6XtIog&ust=1478427655848931)
+![](https://www.google.co.th/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiClPjOspHQAhXCQo8KHZ6uBT8QjRwIBw&url=http%3A%2F%2Fdetechter.com%2F10-free-responsive-jquery-image-slider-plugins%2F&psig=AFQjCNHtGdRsGKOu4MlIcr0lP6fz6XtIog&ust=1478427655848931)
 # Sample Code
 
