@@ -5,6 +5,7 @@
 # ตัวอย่างการใช้งานเบื้องต้น
 JavaScript<br>
 Open the ninja-slider.js with Notepad, and customize the options:<br>
+
 var nsOptions = {<br>
     sliderId: "ninja-slider",<br>
     transitionType: "slide", //"fade","slide","zoom","kenburns 1.2","none"<br>
