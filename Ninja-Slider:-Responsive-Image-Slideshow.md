@@ -45,6 +45,7 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
     `license: "(your license key)"`<br>
 `};`<br>
 # หน้าจอการแสดงผลลัพท์
+![](http://www.menucool.com/slider/ninja-slider/img/3.jpg)
 ![](http://www.menucool.com/slider/ninja-slider/img/a.jpg)
 ![](http://www.menucool.com/slider/ninja-slider/img/b.jpg)
 
