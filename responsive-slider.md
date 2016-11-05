@@ -45,8 +45,6 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
     `license: "(your license key)"`<br>
 `};`<br>
 # หน้าจอการแสดงผลลัพท์
-![](https://www.google.co.th/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiMsILEtJHQAhWHu48KHcrYB3AQjRwIBw&url=https%3A%2F%2Fspeckyboy.com%2Fthe-best-free-responsive-sliders-plugins-for-wordpress%2F&psig=AFQjCNHtGdRsGKOu4MlIcr0lP6fz6XtIog&ust=1478427655848931)
-![](http://www.menucool.com/slider/ninja-slider/img/b.jpg)
-![](https://www.google.co.th/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjz_MWJs5HQAhVDuY8KHWnJCtwQjRwIBw&url=https%3A%2F%2Fwww.magentocommerce.com%2Fmagento-connect%2Fds-responsive-slider.html&psig=AFQjCNHtGdRsGKOu4MlIcr0lP6fz6XtIog&ust=1478427655848931)
+
 # Sample Code
 
