@@ -4,15 +4,15 @@
 ### The 'ism' package that having files: my-slider.css, ism-2.2.min.js and the slide images
 ### The directory structure of 'ism' package:
 ###     ism/
-###       css/
-###         my-slider.css
-###       js/
-###         ism-2.2.min.js
-###       image/
-###         slides/
-###           flower-729514_1280.jpg
-###           beautiful-701678_1280.jpg
-###           summer-192179_1280.jpg
+###     __css/
+###     ____my-slider.css
+###     __js/
+###     ____ism-2.2.min.js
+###     __image/
+###     ____slides/
+###     ______flower-729514_1280.jpg
+###     ______beautiful-701678_1280.jpg
+###     ______summer-192179_1280.jpg
 ## How to install
 ### 1. Paste the following into the head of your HTML file:
 ` <link rel="stylesheet" href="ism/css/my-slider.css"/>`
@@ -50,9 +50,9 @@
 
 # Sample Output
 
-![Image 1](http://imageslidermaker.com/ism/image/slides/flower-729514_1280.jpg)
-![Image 2](http://imageslidermaker.com/ism/image/slides/beautiful-701678_1280.jpg)
-![Image 3](http://imageslidermaker.com/ism/image/slides/summer-192179_1280.jpg)
+![Image 1](https://drive.google.com/file/d/0ByHvA56kuU5XbGJkNk5kR29rbkU/view?usp=sharing)
+![Image 2](https://drive.google.com/file/d/0ByHvA56kuU5XNDFKcVpyT1l0RzQ/view?usp=sharing)
+![Image 3](https://drive.google.com/file/d/0ByHvA56kuU5XeFpCdnh0WTFTYVE/view?usp=sharing)
 
 # Sample Code
 `<html>`
