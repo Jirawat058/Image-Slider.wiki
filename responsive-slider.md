@@ -3,26 +3,27 @@
 2. Click the download button to get the demo's source code: HTML, CSS and JavaScript files. Then copy them into your own project.<br>
 
 # ตัวอย่างการใช้งานเบื้องต้น
-`<!DOCTYPE html>`
-`<html>`
-`<head>`
-    `<title></title>`
-    `<meta name="viewport" content="width=device-width, initial-scale=1.0" />`
-    `<link href="ninja-slider.css" rel="stylesheet" />`
-    `<script src="ninja-slider.js" type="text/javascript"></script>`
-`</head>`
-`<body> `
-    `<div id="ninja-slider">`
-        `<div class="inner">`
-            `<ul>`
-                `<li><a class="ns-img" href="img/1.jpg"></a></li>`
-                `<li><a class="ns-img" href="img/2.jpg"></a></li>`
-                `<li><a href="/"><img class="ns-img" src="img/3.jpg"></a></li>`
-            `</ul>`
-        `</div>`
-    `</div>`
-`</body>`
-`</html>`
+HTML<br>
+`<!DOCTYPE html>`<br>
+`<html>`<br>
+`<head>`<br>
+    `<title></title>`<br>
+    `<meta name="viewport" content="width=device-width, initial-scale=1.0" />`<br>
+    `<link href="ninja-slider.css" rel="stylesheet" />`<br>
+    `<script src="ninja-slider.js" type="text/javascript"></script>`<br>
+`</head>`<br>
+`<body> `<br>
+    `<div id="ninja-slider">`<br>
+        `<div class="inner">`<br>
+            `<ul>`<br>
+                `<li><a class="ns-img" href="img/1.jpg"></a></li>`<br>
+                `<li><a class="ns-img" href="img/2.jpg"></a></li>`<br>
+                `<li><a href="/"><img class="ns-img" src="img/3.jpg"></a></li>`<br>
+            `</ul>`<br>
+        `</div>`<br>
+    `</div>`<br>
+`</body>`<br>
+`</html>`<br>
 
 JavaScript<br>
 Open the ninja-slider.js with Notepad, and customize the options:<br>
