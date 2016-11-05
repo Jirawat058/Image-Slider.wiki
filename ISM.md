@@ -80,39 +80,67 @@
 
 # Sample Code
 `<html>`
+
 `<head>`
+
 `<title>Your slider in a simple web page</title>`
 
 `<style>`
+
 `body { background-color: #fff; color: #000; padding: 0; margin: 0; }`
+
 `.container { width: 900px; margin: auto; padding-top: 1em; }`
+
 `.container .ism-slider { margin-left: auto; margin-right: auto; }`
+
 `</style>`
 
 `<link rel="stylesheet" href="ism/css/my-slider.css"/>`
+
 `<script src="ism/js/ism-2.2.min.js"></script>`
 
 `</head>`
+
 `<body>`
+
 `<div class='container'>`
 
 `<div class="ism-slider" id="my-slider">`
+
   `<ol>`
+
     `<li>`
+
       `<img src="ism/image/slides/flower-729514_1280.jpg">`
+
       `<div class="ism-caption ism-caption-0">My slide caption text 1</div>`
+
     `</li>`
+
     `<li>`
+
       `<img src="ism/image/slides/beautiful-701678_1280.jpg">`
+
       `<div class="ism-caption ism-caption-0">My slide caption text 2</div>`
+
     `</li>`
+
     `<li>`
+
       `<img src="ism/image/slides/summer-192179_1280.jpg">`
+
       `<div class="ism-caption ism-caption-0">My slide caption text 3</div>`
+
     `</li>`
+
   `</ol>`
+
 `</div>`
+
 `<p class="ism-badge" id="my-slider-ism-badge"><a class="ism-link" href="http://imageslidermaker.com" rel="nofollow">generated with ISM</a></p>`
+
 `</section></div>`
+
 `</body>`
+
 `</html>`
