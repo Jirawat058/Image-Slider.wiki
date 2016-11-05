@@ -45,3 +45,7 @@ Load the necessary JavaScript files at the end of the html document.
 ``<script src="jslider.jquery.js"></script>``
 
 
+# # หน้าจอแสดงผลลัพธ์
+![](http://static.softoware.net/data/programs/images/tiny-carousel_2_78930.png)
+
+![](http://jquerypluginplus.com/wp-content/uploads/2014/10/tiny-carousel.png)
