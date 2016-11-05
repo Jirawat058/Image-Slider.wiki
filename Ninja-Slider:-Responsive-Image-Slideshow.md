@@ -68,3 +68,24 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
 `};`<br>
 
 `var nslider = new NinjaSlider(nsOptions);`<br>
+
+
+`var nsOptions =`<br>
+`{`<br>
+    `sliderId: "ninja-slider",`<br>
+    `transitionType: "zoom", //"fade", "slide", "zoom", "kenburns 1.2" or "none"`<br>
+    `autoAdvance: true,`<br>
+    `delay: 4000,`<br>
+    `transitionSpeed: 1000,`<br>
+    `aspectRatio: "2:1",`<br>
+    `initSliderByCallingInitFunc: false,`<br>
+    `shuffle: false,`<br>
+    `startSlideIndex: 0, //0-based`<br>
+    `navigateByTap: true,`<br>
+    `pauseOnHover: false,`<br>
+    `keyboardNav: true,`<br>
+    `before: null,`<br>
+    `license: "mylicense"`<br>
+`};`<br>
+
+`var nslider = new NinjaSlider(nsOptions);`<br>
