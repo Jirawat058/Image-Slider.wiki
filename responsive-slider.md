@@ -51,5 +51,6 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
 
 ![](https://www.google.co.th/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwiClPjOspHQAhXCQo8KHZ6uBT8QjRwIBw&url=http%3A%2F%2Fdetechter.com%2F10-free-responsive-jquery-image-slider-plugins%2F&psig=AFQjCNHtGdRsGKOu4MlIcr0lP6fz6XtIog&ust=1478427655848931)<br>
 ![](https://www.google.co.th/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwin7Pz1spHQAhUMLY8KHVJ0Cz8QjRwIBw&url=http%3A%2F%2Fwww.webhostingreviewslist.com%2Fwordpress-plugins%2F10-free-responsive-image-slider-wordpress-plugins%2F&psig=AFQjCNHtGdRsGKOu4MlIcr0lP6fz6XtIog&ust=1478427655848931)
+![](https://www.google.co.th/url?sa=i&rct=j&q=&esrc=s&source=images&cd=&cad=rja&uact=8&ved=0ahUKEwjz_MWJs5HQAhVDuY8KHWnJCtwQjRwIBw&url=https%3A%2F%2Fwww.magentocommerce.com%2Fmagento-connect%2Fds-responsive-slider.html&psig=AFQjCNHtGdRsGKOu4MlIcr0lP6fz6XtIog&ust=1478427655848931)
 # Sample Code
 
