@@ -24,6 +24,6 @@ var nsOptions = {<br>
 };<br>
 # หน้าจอการแสดงผลลัพท์
 
-![](http://www.menucool.com/responsive-slider#)
+![](http://www.menucool.com/slider/ninja-slider/img/a.jpg)
 # Sample Code
 
