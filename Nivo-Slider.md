@@ -33,7 +33,7 @@ jQuery ต้องมีเวอร์ชั่น 1.7 หรือมาก�
 `<div class="ribbon"></div>`<br>
 `<div id="slider" class="nivoSlider">`<br>
 `<img src="images/slide1.jpg" alt="" />`<br>
-`<a href="http://www.itoffside.com"><img src="images/slide2.jpg" alt="" title="#htmlcaption" /></a>`<br>
+`<img src="images/slide2.jpg" alt="" title="#htmlcaption" /></a>`<br>
 `<img src="images/slide3.jpg" alt="" title="This is an example of a caption" />`<br>
 `<img src="images/slide4.jpg" alt="" />`<br>
 `</div>`<br>
