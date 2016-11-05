@@ -49,28 +49,10 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
 ![](http://www.menucool.com/slider/ninja-slider/img/b.jpg)
 ![](http://www.menucool.com/slider/ninja-slider/img/d.jpg)
 # Sample Code
-`var nsOptions =`<br>
-`{`<br>
-    `sliderId: "ninja-slider",`<br>
-    `transitionType: "slide", //"fade", "slide", "zoom", "kenburns 1.2" or "none"`<br>
-    `autoAdvance: true,`<br>
-    `delay: "default",`<br>
-    `transitionSpeed: "default",`<br>
-    `aspectRatio: "9:6",`<br>
-    `initSliderByCallingInitFunc: false,`<br>
-    `shuffle: false,`<br>
-    `startSlideIndex: 0, //0-based`<br>
-    `navigateByTap: true,`<br>
-    `pauseOnHover: false,`<br>
-    `keyboardNav: true,`<br>
-    `before: null,`<br>
-    `license: "mylicense"`<br>
-`};`<br>
+Zoom effect
+Set by the transitionType option in the ninja-slider.js:
 
-`var nslider = new NinjaSlider(nsOptions);`<br>
-
-
-`var nsOptions =`<br>
+`var nsOptions = { transitionType: "zoom" }`<br>
 `{`<br>
     `sliderId: "ninja-slider",`<br>
     `transitionType: "zoom", //"fade", "slide", "zoom", "kenburns 1.2" or "none"`<br>
