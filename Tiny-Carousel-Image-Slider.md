@@ -36,3 +36,12 @@
 ``</div>``
 
 ``</div>``
+
+
+Load the necessary JavaScript files at the end of the html document.
+
+``<script src="//code.jquery.com/jquery-3.1.0.min.js"></script>``
+
+``<script src="jslider.jquery.js"></script>``
+
+
