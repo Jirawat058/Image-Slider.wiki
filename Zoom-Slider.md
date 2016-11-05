@@ -44,10 +44,11 @@ Open the ninja-slider.js with Notepad, and customize the options:<br>
     `(...rarely used options)`<br>
     `license: "(your license key)"`<br>
 `};`<br>
-Zoom effect
+
+Zoom effect<br>
 `var nsOptions = { transitionType: "zoom" }`<br>
 
-100% full-width
+100% full-width<br>
 `#ninja-slider div.slider-inner { max-width:800px; }`<br>
 # หน้าจอการแสดงผลลัพท์
 ![](http://www.menucool.com/slider/ninja-slider/img/1.jpg)
