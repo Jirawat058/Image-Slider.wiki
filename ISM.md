@@ -30,9 +30,8 @@
 
 ` <div class="ism-slider" id="my-slider">`
 
-   <ol>
-
-     <li>
+`   <ol>`
+`     <li>`
 
        `<img src="ism/image/slides/flower-729514_1280.jpg">`
 
